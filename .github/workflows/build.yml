@@ -15,10 +15,8 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-    - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
     - name: Build Mod
-      run: ./gradlew build
+      run: gradlew build
     - name: Upload Mod Artifact
       uses: actions/upload-artifact@v4
       with:
