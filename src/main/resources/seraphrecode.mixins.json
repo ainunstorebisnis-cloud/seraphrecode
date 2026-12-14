@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.seraphrecode.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "ClientPlayNetworkHandlerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

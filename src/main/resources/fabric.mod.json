@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "seraphrecode",
+  "version": "${version}",
+  "name": "SeraphRecode",
+  "description": "Advanced Chunk Scanner & Visuals.",
+  "authors": ["Kaku", "Bro"],
+  "entrypoints": {
+    "client": [
+      { "adapter": "kotlin", "value": "com.seraphrecode.SeraphRecode" }
+    ]
+  },
+  "mixins": [ "seraphrecode.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.15.7",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "minecraft": "~1.20.4"
+  }
+}
